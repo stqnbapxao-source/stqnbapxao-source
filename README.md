@@ -1,0 +1,47 @@
+<p align="center">
+  <img src="./assets/structmint-og-banner.png" alt="StructMint — Deterministic Pay-Per-Event Apify Actors &amp; MCP Tools" width="100%" />
+</p>
+
+<h3 align="center">Deterministic Pay-Per-Event Apify Actors, Remote MCP Tools &amp; Open Automation Benchmarks</h3>
+
+<p align="center">
+  <a href="https://apify.com/structmint"><img src="https://img.shields.io/badge/Apify_Store-20_Actors_Live-10B981?style=flat-square" alt="Apify Store 20 Actors" /></a>
+  <a href="https://marketplace.dify.ai/plugin/structmint/structmint_automation"><img src="https://img.shields.io/badge/Dify_Plugin-v0.2.0-2563EB?style=flat-square" alt="Dify Plugin v0.2.0" /></a>
+  <a href="https://glama.ai/mcp/servers/stqnbapxao-source/structmint-b2b-automation-kit"><img src="https://img.shields.io/badge/Glama-Connector_100%25_%C2%B7_Server_92%25-059669?style=flat-square" alt="Glama Connector 100% / Server 92%" /></a>
+  <a href="https://www.skillsdirectory.com/skills/stqnbapxao-source-structmint-pdf-ocr-tables"><img src="https://img.shields.io/badge/SkillsDirectory-Grade_A_100%2F100-10B981?style=flat-square" alt="SkillsDirectory Grade A 100/100" /></a>
+  <a href="https://clawhub.ai/stqnbapxao-source/skills/structmint-automation"><img src="https://img.shields.io/badge/ClawHub-4_Skills-EA580C?style=flat-square" alt="ClawHub 4 Skills" /></a>
+  <a href="https://hol.org/registry/plugins/io.github.stqnbapxao-source%2Fstructmint-media-pdf-mcp"><img src="https://img.shields.io/badge/HOL_Registry-Owner_Verified-111827?style=flat-square" alt="HOL Registry Owner Verified" /></a>
+  <a href="https://huggingface.co/Structmint"><img src="https://img.shields.io/badge/Hugging_Face-Benchmarks-F59E0B?style=flat-square" alt="Hugging Face Benchmarks" /></a>
+  <a href="https://www.kaggle.com/structmint"><img src="https://img.shields.io/badge/Kaggle-Datasets_%26_Notebooks-20BEFF?style=flat-square" alt="Kaggle Notebooks" /></a>
+</p>
+
+StructMint builds stateless, container-free Pay-Per-Event utilities for **AI agents, n8n, Make, Dify, and TypeScript/Python pipelines** on [Apify](https://apify.com/structmint).
+
+- **`$0` Failed-File Billing** — skipped, unchanged, silent, or failed items are never billed as outputs
+- **Hard Spend Caps** — built-in `maxTotalChargeUsd` protection on every MCP tool and Actor run
+- **`$5/mo` Free Apify Starter Credit** — every Apify account starts with `$5/mo` free usage (~2,000 OCR pages, ~1,400 CWV audits, ~900 min Whisper, or ~625 2x/4x upscales)
+
+---
+
+### Flagship Pay-Per-Event Actors
+
+| Tool | Core Capability | Transparent Pay-Per-Event Rate | Store |
+|---|---|---|---|
+| **PDF & Image OCR Text Extractor** | Hybrid RapidOCR ONNX + digital PDF fast path (`99.23%` confidence, 4-angle EXIF/180° recovery) | `$0.0025 / OCR page` (`$0.0005` digital page) | [Open](https://apify.com/structmint/pdf-image-ocr-text-extractor) |
+| **PDF Structured Tables & Watch** | Deterministic JSON/CSV/Markdown tables, page-cited RAG chunks & report diffs | `$0.004–$0.006 / PDF` (`$0` unchanged) | [Open](https://apify.com/structmint/pdf-structured-tables-watch) |
+| **Audio & Podcast Whisper Transcriber** | Local Whisper INT8 + Silero VAD or BYOK Groq/OpenAI/Deepgram (`JSON`/`SRT`/`VTT`/RAG) | `$0.0060–$0.0075 / min` local (`$0.0020–$0.0025` BYOK) | [Open](https://apify.com/structmint/audio-podcast-transcriber) |
+| **Bulk File & Media Downloader** | Parallel downloads, sharp WebP/AVIF conversion, SHA-256 skip, streaming `ARCHIVE.zip`, direct S3/R2/B2 sync | `$0.0014–$0.0018 / file` (`~$0.33 / 100 WebP→R2`) | [Open](https://apify.com/structmint/bulk-file-media-downloader) |
+| **AI Image Upscaler (2x / 4x Batch)** | Pre-baked Real-ESRGAN ONNX upscaling with overlapping tiles & RGBA alpha transparency | `$0.008 / image` (`$0` failed images) | [Open](https://apify.com/structmint/ai-image-upscaler-2x-4x-batch) |
+| **PageSpeed & Lighthouse CWV Auditor** | Bulk Lighthouse 12 + CrUX Core Web Vitals (`LCP`, `CLS`, `TBT`, `SEO`, `A11y`), Mobile/Desktop, CSV export | `$0.0035 / audit` (`$0` timeouts) | [Open](https://apify.com/structmint/pagespeed-lighthouse-cwv-auditor) |
+| **Dataset Lead & List Dedupe Normalizer** | High-throughput CSV/Excel/Dataset deduplication, E.164/domain normalization & native `.csv`/`.xlsx` export | `$0.30 / 1k rows` (`$1.80 / 6k` clean rows) | [Open](https://apify.com/structmint/dataset-lead-dedupe-normalizer) |
+| **Google Sheets Dataset Sync** | Bidirectional Apify ↔ Google Sheets export/upsert/import with Service Account JSON or Apps Script Webhook + 429 retry | `$0.005 / sync + $0.10 / 1k rows` (`$0` unchanged) | [Open](https://apify.com/structmint/google-sheets-dataset-sync) |
+
+---
+
+### Quick Connect & Open Ecosystem
+
+- **Remote Streamable HTTP MCP (0-Auth Discovery):** `https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp`
+- **Pinned `npx` MCP / CLI:** `npx -y github:stqnbapxao-source/structmint-b2b-automation-kit#mcp-v1.2.0 --list`
+- **MIT Hub, n8n/Make Templates & TypeScript SDK:** [`stqnbapxao-source/structmint-b2b-automation-kit`](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) · [Live Playground & Docs](https://stqnbapxao-source.github.io/structmint-b2b-automation-kit/)
+- **Integrations:** [Official Dify Marketplace (`structmint_automation v0.2.0`)](https://marketplace.dify.ai/plugin/structmint/structmint_automation) · [Glama MCP](https://glama.ai/mcp/servers/stqnbapxao-source/structmint-b2b-automation-kit) · [ClawHub](https://clawhub.ai/stqnbapxao-source/skills/structmint-automation) · [agentskill.sh](https://agentskill.sh/@stqnbapxao-source)
+- **Open Benchmarks & Engineering Notes:** [Hugging Face (`Structmint`)](https://huggingface.co/Structmint) · [Kaggle (`structmint`)](https://www.kaggle.com/structmint) · [Dev.to](https://dev.to/structmint) · [Hashnode](https://structmint.hashnode.dev)
