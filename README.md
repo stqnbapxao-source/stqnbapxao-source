@@ -55,6 +55,7 @@ Try the [Zero-Token Live Browser Playground](https://stqnbapxao-source.github.io
 
 ### Quick Connect & Open Ecosystem
 
+- **New Open-Source MIT CLI & GitHub Action (`pdf-table-diff` `v0.1.0`):** [`stqnbapxao-source/pdf-table-diff`](https://github.com/stqnbapxao-source/pdf-table-diff) — Extract & diff borderless multi-page PDF invoice/schedule tables locally (`40/40` tests, CI verified, zero API key; catches 4 changed cells even when invoice grand totals stay identical and items shift pages).
 - **Interactive Zero-Token Browser Playground & Blue-Ocean Benchmarks:** [Launch Live Playground (`playground.html`)](https://stqnbapxao-source.github.io/structmint-blue-ocean-benchmarks/playground.html) · [`stqnbapxao-source/structmint-blue-ocean-benchmarks`](https://github.com/stqnbapxao-source/structmint-blue-ocean-benchmarks) · [Request a Free Public Verification Check](https://github.com/stqnbapxao-source/structmint-blue-ocean-benchmarks/issues/1)
 - **1-Click Free-Tier Presets & Benchmark Samples:** [Try 1-Click Presets (`#apify-samples`)](https://stqnbapxao-source.github.io/structmint-b2b-automation-kit/#apify-samples) · [Submit a Public/Synthetic Sample (`#request-a-sample`)](https://stqnbapxao-source.github.io/structmint-b2b-automation-kit/#request-a-sample)
 - **Self-Hosted n8n Community Node (`v0.1.1`, MIT, AI Agent Ready):** [`n8n-nodes-structmint`](https://github.com/stqnbapxao-source/n8n-nodes-structmint) · [Direct Tarball (`v0.1.1`) & 1080p Cloud Benchmark Video](https://github.com/stqnbapxao-source/n8n-nodes-structmint/releases/tag/v0.1.1)
